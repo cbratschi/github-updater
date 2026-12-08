@@ -1,5 +1,9 @@
 #### [unreleased]
 
+#### 9.9.41 / 2026-12-08
+
+* stopped offering incompatible git-updater language packs for the github-updater plugin
+
 #### 9.9.40 / 2026-07-10
 
 * clarified that private Bitbucket Cloud archives require user-scoped credentials and do not support repository, workspace, or project access tokens
