@@ -21,7 +21,7 @@
  * Network:           true
  * GitHub Plugin URI: https://github.com/cbratschi/github-updater
  * Requires at least: 6.0
- * Tested up to:      7.0
+ * Tested up to:      7.2
  * Requires PHP:      7.4
  */
 

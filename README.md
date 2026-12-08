@@ -12,7 +12,7 @@ This is a fork of GitHub Updater 9.9.10 with features backported from more recen
 * Tags: plugin, theme, update, updater, github, bitbucket, gitlab, remote install
 * Requires at least: 5.9
 * Requires PHP: 7.4
-* Tested up to: trunk
+* Tested up to: 7.2
 * Stable tag: [master](https://github.com/afragen/github-updater/releases/latest)
 * Donate link: <https://github.com/sponsors/afragen>
 * License: GPLv2 or later

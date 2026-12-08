@@ -3,6 +3,7 @@
 #### 9.9.41 / 2026-12-08
 
 * stopped offering incompatible git-updater language packs for the github-updater plugin
+* declared compatibility with WordPress 7.2
 
 #### 9.9.40 / 2026-07-10
 

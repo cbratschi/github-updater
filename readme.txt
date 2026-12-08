@@ -4,7 +4,7 @@ Donate link: <https://github.com/sponsors/afragen>
 Tags: plugin, theme, language pack, updater, remote install
 Requires at least: 5.9
 Requires PHP: 7.4
-Tested up to: trunk
+Tested up to: 7.2
 Stable tag: master
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
